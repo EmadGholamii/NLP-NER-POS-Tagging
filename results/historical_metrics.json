@@ -1,0 +1,846 @@
+{
+  "provenance": "Original supplied notebook outputs, not rerun. Rounded values as printed. BiGRU described in report but no independently executed BiGRU notebook supplied; numeric results not verified.",
+  "ner": {
+    "source": "p1(1).ipynb",
+    "preprocessing": {
+      "target_annotations": 2229,
+      "window_fixes": 114,
+      "removed_unfixed_or_empty_label": 19,
+      "documents": 220,
+      "split_documents": {
+        "train": 176,
+        "val": 22,
+        "test": 22
+      },
+      "overlap_removed": {
+        "train": 38,
+        "val": 5,
+        "test": 0
+      }
+    },
+    "best_epoch": 18,
+    "best_validation_micro_f1": 0.5678,
+    "validation_history": [
+      {
+        "epoch": 1,
+        "loss": 88182.37,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      {
+        "epoch": 2,
+        "loss": 19031.562,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      {
+        "epoch": 3,
+        "loss": 7057.555,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      {
+        "epoch": 4,
+        "loss": 5940.0205,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      {
+        "epoch": 5,
+        "loss": 5308.5317,
+        "precision": 0.3636,
+        "recall": 0.0838,
+        "f1": 0.1362
+      },
+      {
+        "epoch": 6,
+        "loss": 4621.6655,
+        "precision": 0.3396,
+        "recall": 0.0942,
+        "f1": 0.1475
+      },
+      {
+        "epoch": 7,
+        "loss": 4032.2937,
+        "precision": 0.494,
+        "recall": 0.2147,
+        "f1": 0.2993
+      },
+      {
+        "epoch": 8,
+        "loss": 3632.5688,
+        "precision": 0.5089,
+        "recall": 0.2984,
+        "f1": 0.3762
+      },
+      {
+        "epoch": 9,
+        "loss": 2881.5127,
+        "precision": 0.5412,
+        "recall": 0.4817,
+        "f1": 0.5097
+      },
+      {
+        "epoch": 10,
+        "loss": 2443.3083,
+        "precision": 0.5756,
+        "recall": 0.5183,
+        "f1": 0.5455
+      },
+      {
+        "epoch": 11,
+        "loss": 2224.0183,
+        "precision": 0.6176,
+        "recall": 0.4398,
+        "f1": 0.5138
+      },
+      {
+        "epoch": 12,
+        "loss": 2041.2124,
+        "precision": 0.6286,
+        "recall": 0.4607,
+        "f1": 0.5317
+      },
+      {
+        "epoch": 13,
+        "loss": 1878.8127,
+        "precision": 0.5814,
+        "recall": 0.5236,
+        "f1": 0.551
+      },
+      {
+        "epoch": 14,
+        "loss": 1697.6349,
+        "precision": 0.5872,
+        "recall": 0.5288,
+        "f1": 0.5565
+      },
+      {
+        "epoch": 15,
+        "loss": 1631.2499,
+        "precision": 0.6039,
+        "recall": 0.4869,
+        "f1": 0.5391
+      },
+      {
+        "epoch": 16,
+        "loss": 1543.7294,
+        "precision": 0.5544,
+        "recall": 0.5602,
+        "f1": 0.5573
+      },
+      {
+        "epoch": 17,
+        "loss": 1392.2692,
+        "precision": 0.6324,
+        "recall": 0.4503,
+        "f1": 0.526
+      },
+      {
+        "epoch": 18,
+        "loss": 1348.7498,
+        "precision": 0.555,
+        "recall": 0.5812,
+        "f1": 0.5678
+      },
+      {
+        "epoch": 19,
+        "loss": 1299.2703,
+        "precision": 0.5797,
+        "recall": 0.4188,
+        "f1": 0.4863
+      },
+      {
+        "epoch": 20,
+        "loss": 1242.6267,
+        "precision": 0.5864,
+        "recall": 0.4974,
+        "f1": 0.5382
+      }
+    ],
+    "entity_test_original_wrong_document_presence_counts": [
+      {
+        "label": "Email Address",
+        "precision": 0.75,
+        "recall": 0.882,
+        "f1": 0.811
+      },
+      {
+        "label": "Location",
+        "precision": 0.5,
+        "recall": 0.6,
+        "f1": 0.545
+      },
+      {
+        "label": "Name",
+        "precision": 0.947,
+        "recall": 0.818,
+        "f1": 0.878
+      },
+      {
+        "label": "Designation",
+        "precision": 0.64,
+        "recall": 0.615,
+        "f1": 0.627
+      },
+      {
+        "label": "College Name",
+        "precision": 0.72,
+        "recall": 0.643,
+        "f1": 0.679
+      },
+      {
+        "label": "Skills",
+        "precision": 0.588,
+        "recall": 0.417,
+        "f1": 0.488
+      }
+    ],
+    "token_test": {
+      "accuracy": 0.9361,
+      "macro_precision": 0.7361,
+      "macro_recall": 0.6705,
+      "macro_f1": 0.6927,
+      "weighted_f1": 0.93,
+      "tokens": 15254,
+      "per_label": [
+        {
+          "label": "B-College Name",
+          "precision": 0.8485,
+          "recall": 0.7778,
+          "f1": 0.8116,
+          "support": 36
+        },
+        {
+          "label": "B-Designation",
+          "precision": 0.6429,
+          "recall": 0.75,
+          "f1": 0.6923,
+          "support": 48
+        },
+        {
+          "label": "B-Email Address",
+          "precision": 0.75,
+          "recall": 0.8824,
+          "f1": 0.8108,
+          "support": 17
+        },
+        {
+          "label": "B-Location",
+          "precision": 0.4375,
+          "recall": 0.6,
+          "f1": 0.506,
+          "support": 35
+        },
+        {
+          "label": "B-Name",
+          "precision": 0.9474,
+          "recall": 0.7826,
+          "f1": 0.8571,
+          "support": 23
+        },
+        {
+          "label": "B-Skills",
+          "precision": 0.7368,
+          "recall": 0.4242,
+          "f1": 0.5385,
+          "support": 33
+        },
+        {
+          "label": "I-College Name",
+          "precision": 0.8043,
+          "recall": 0.7115,
+          "f1": 0.7551,
+          "support": 104
+        },
+        {
+          "label": "I-Designation",
+          "precision": 0.6742,
+          "recall": 0.6818,
+          "f1": 0.678,
+          "support": 88
+        },
+        {
+          "label": "I-Email Address",
+          "precision": 1,
+          "recall": 0.8571,
+          "f1": 0.9231,
+          "support": 14
+        },
+        {
+          "label": "I-Location",
+          "precision": 0,
+          "recall": 0,
+          "f1": 0,
+          "support": 4
+        },
+        {
+          "label": "I-Name",
+          "precision": 0.9474,
+          "recall": 0.7826,
+          "f1": 0.8571,
+          "support": 23
+        },
+        {
+          "label": "I-Skills",
+          "precision": 0.8331,
+          "recall": 0.4818,
+          "f1": 0.6106,
+          "support": 1212
+        },
+        {
+          "label": "O",
+          "precision": 0.9473,
+          "recall": 0.9841,
+          "f1": 0.9653,
+          "support": 13617
+        },
+        {
+          "label": "macro avg",
+          "precision": 0.7361,
+          "recall": 0.6705,
+          "f1": 0.6927,
+          "support": 15254
+        },
+        {
+          "label": "weighted avg",
+          "precision": 0.9324,
+          "recall": 0.9361,
+          "f1": 0.93,
+          "support": 15254
+        }
+      ]
+    }
+  },
+  "pos": {
+    "baseline": {
+      "source": "p2_1.ipynb",
+      "accuracy": 0.9124
+    },
+    "gru": {
+      "source": "p2_2.ipynb",
+      "validation_history": [
+        {
+          "epoch": 1,
+          "loss": 0.4272,
+          "accuracy": 0.8778,
+          "precision": 0.6672,
+          "recall": 0.8616,
+          "f1": 0.6973
+        },
+        {
+          "epoch": 2,
+          "loss": 0.2607,
+          "accuracy": 0.8928,
+          "precision": 0.7282,
+          "recall": 0.8897,
+          "f1": 0.7398
+        },
+        {
+          "epoch": 3,
+          "loss": 0.2385,
+          "accuracy": 0.9324,
+          "precision": 0.7498,
+          "recall": 0.8795,
+          "f1": 0.7666
+        },
+        {
+          "epoch": 4,
+          "loss": 0.2058,
+          "accuracy": 0.9356,
+          "precision": 0.812,
+          "recall": 0.9108,
+          "f1": 0.8241
+        },
+        {
+          "epoch": 5,
+          "loss": 0.2179,
+          "accuracy": 0.9416,
+          "precision": 0.7723,
+          "recall": 0.8845,
+          "f1": 0.7971
+        },
+        {
+          "epoch": 6,
+          "loss": 0.2258,
+          "accuracy": 0.945,
+          "precision": 0.7969,
+          "recall": 0.9037,
+          "f1": 0.814
+        },
+        {
+          "epoch": 7,
+          "loss": 0.2439,
+          "accuracy": 0.945,
+          "precision": 0.8102,
+          "recall": 0.8991,
+          "f1": 0.8287
+        },
+        {
+          "epoch": 8,
+          "loss": 0.2925,
+          "accuracy": 0.9478,
+          "precision": 0.8026,
+          "recall": 0.897,
+          "f1": 0.8202
+        },
+        {
+          "epoch": 9,
+          "loss": 0.3085,
+          "accuracy": 0.9495,
+          "precision": 0.8095,
+          "recall": 0.8869,
+          "f1": 0.8264
+        },
+        {
+          "epoch": 10,
+          "loss": 0.2527,
+          "accuracy": 0.9502,
+          "precision": 0.8065,
+          "recall": 0.8868,
+          "f1": 0.8251
+        },
+        {
+          "epoch": 11,
+          "loss": 0.2519,
+          "accuracy": 0.9475,
+          "precision": 0.7929,
+          "recall": 0.8787,
+          "f1": 0.8086
+        },
+        {
+          "epoch": 12,
+          "loss": 0.2923,
+          "accuracy": 0.9512,
+          "precision": 0.8144,
+          "recall": 0.8865,
+          "f1": 0.8317
+        },
+        {
+          "epoch": 13,
+          "loss": 0.3271,
+          "accuracy": 0.951,
+          "precision": 0.8147,
+          "recall": 0.8805,
+          "f1": 0.8298
+        },
+        {
+          "epoch": 14,
+          "loss": 0.3033,
+          "accuracy": 0.952,
+          "precision": 0.8118,
+          "recall": 0.9045,
+          "f1": 0.8301
+        },
+        {
+          "epoch": 15,
+          "loss": 0.3211,
+          "accuracy": 0.9522,
+          "precision": 0.8181,
+          "recall": 0.8895,
+          "f1": 0.8368
+        },
+        {
+          "epoch": 16,
+          "loss": 0.3233,
+          "accuracy": 0.9535,
+          "precision": 0.8325,
+          "recall": 0.8922,
+          "f1": 0.8474
+        },
+        {
+          "epoch": 17,
+          "loss": 0.3564,
+          "accuracy": 0.9536,
+          "precision": 0.8467,
+          "recall": 0.898,
+          "f1": 0.86
+        },
+        {
+          "epoch": 18,
+          "loss": 0.3243,
+          "accuracy": 0.9534,
+          "precision": 0.8275,
+          "recall": 0.8778,
+          "f1": 0.8387
+        },
+        {
+          "epoch": 19,
+          "loss": 0.3204,
+          "accuracy": 0.952,
+          "precision": 0.83,
+          "recall": 0.893,
+          "f1": 0.8439
+        },
+        {
+          "epoch": 20,
+          "loss": 0.328,
+          "accuracy": 0.9518,
+          "precision": 0.8494,
+          "recall": 0.8984,
+          "f1": 0.86
+        }
+      ],
+      "initial_test_error": "Found input variables with inconsistent numbers of samples: [37965, 16586]",
+      "later_test": {
+        "accuracy": 0.9443,
+        "macro_precision": 0.8293,
+        "macro_recall": 0.8484,
+        "macro_f1": 0.8089,
+        "tokens": 37965,
+        "per_label": [
+          {
+            "label": "#",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 15
+          },
+          {
+            "label": "$",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 329
+          },
+          {
+            "label": "''",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 208
+          },
+          {
+            "label": "(",
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0
+          },
+          {
+            "label": ")",
+            "precision": 0,
+            "recall": 0,
+            "f1": 0,
+            "support": 0
+          },
+          {
+            "label": ",",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 1790
+          },
+          {
+            "label": "-LRB-",
+            "precision": 1,
+            "recall": 0.2453,
+            "f1": 0.3939,
+            "support": 53
+          },
+          {
+            "label": "-NONE-",
+            "precision": 0.994,
+            "recall": 0.9976,
+            "f1": 0.9958,
+            "support": 2486
+          },
+          {
+            "label": "-RRB-",
+            "precision": 1,
+            "recall": 0.3571,
+            "f1": 0.5263,
+            "support": 56
+          },
+          {
+            "label": ".",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 1466
+          },
+          {
+            "label": ":",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 158
+          },
+          {
+            "label": "CC",
+            "precision": 0.9952,
+            "recall": 0.994,
+            "f1": 0.9946,
+            "support": 829
+          },
+          {
+            "label": "CD",
+            "precision": 0.985,
+            "recall": 0.9147,
+            "f1": 0.9486,
+            "support": 1724
+          },
+          {
+            "label": "DT",
+            "precision": 0.9909,
+            "recall": 0.9836,
+            "f1": 0.9872,
+            "support": 2979
+          },
+          {
+            "label": "EX",
+            "precision": 0.9355,
+            "recall": 1,
+            "f1": 0.9667,
+            "support": 29
+          },
+          {
+            "label": "FW",
+            "precision": 0.3333,
+            "recall": 1,
+            "f1": 0.5,
+            "support": 1
+          },
+          {
+            "label": "IN",
+            "precision": 0.9869,
+            "recall": 0.9313,
+            "f1": 0.9583,
+            "support": 3713
+          },
+          {
+            "label": "JJ",
+            "precision": 0.8604,
+            "recall": 0.8608,
+            "f1": 0.8606,
+            "support": 2177
+          },
+          {
+            "label": "JJR",
+            "precision": 0.8812,
+            "recall": 0.7581,
+            "f1": 0.815,
+            "support": 186
+          },
+          {
+            "label": "JJS",
+            "precision": 0.9062,
+            "recall": 0.8169,
+            "f1": 0.8593,
+            "support": 71
+          },
+          {
+            "label": "LS",
+            "precision": 1,
+            "recall": 0.3333,
+            "f1": 0.5,
+            "support": 3
+          },
+          {
+            "label": "MD",
+            "precision": 0.987,
+            "recall": 1,
+            "f1": 0.9935,
+            "support": 381
+          },
+          {
+            "label": "NN",
+            "precision": 0.9185,
+            "recall": 0.9217,
+            "f1": 0.9201,
+            "support": 5298
+          },
+          {
+            "label": "NNP",
+            "precision": 0.9554,
+            "recall": 0.9782,
+            "f1": 0.9667,
+            "support": 3218
+          },
+          {
+            "label": "NNPS",
+            "precision": 0.8372,
+            "recall": 0.6316,
+            "f1": 0.72,
+            "support": 114
+          },
+          {
+            "label": "NNS",
+            "precision": 0.9724,
+            "recall": 0.9261,
+            "f1": 0.9487,
+            "support": 2356
+          },
+          {
+            "label": "PDT",
+            "precision": 0.2097,
+            "recall": 0.8125,
+            "f1": 0.3333,
+            "support": 16
+          },
+          {
+            "label": "POS",
+            "precision": 0.9943,
+            "recall": 1,
+            "f1": 0.9971,
+            "support": 348
+          },
+          {
+            "label": "PRP",
+            "precision": 0.9981,
+            "recall": 0.9962,
+            "f1": 0.9971,
+            "support": 521
+          },
+          {
+            "label": "PRP$",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 257
+          },
+          {
+            "label": "RB",
+            "precision": 0.9051,
+            "recall": 0.8791,
+            "f1": 0.8919,
+            "support": 976
+          },
+          {
+            "label": "RBR",
+            "precision": 0.3226,
+            "recall": 0.5128,
+            "f1": 0.396,
+            "support": 39
+          },
+          {
+            "label": "RBS",
+            "precision": 0.4211,
+            "recall": 0.6154,
+            "f1": 0.5,
+            "support": 13
+          },
+          {
+            "label": "RP",
+            "precision": 0.2143,
+            "recall": 0.8947,
+            "f1": 0.3458,
+            "support": 57
+          },
+          {
+            "label": "TO",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 847
+          },
+          {
+            "label": "UH",
+            "precision": 0.25,
+            "recall": 1,
+            "f1": 0.4,
+            "support": 1
+          },
+          {
+            "label": "VB",
+            "precision": 0.8812,
+            "recall": 0.9496,
+            "f1": 0.9141,
+            "support": 992
+          },
+          {
+            "label": "VBD",
+            "precision": 0.9587,
+            "recall": 0.9167,
+            "f1": 0.9373,
+            "support": 1165
+          },
+          {
+            "label": "VBG",
+            "precision": 0.8111,
+            "recall": 0.9041,
+            "f1": 0.8551,
+            "support": 532
+          },
+          {
+            "label": "VBN",
+            "precision": 0.8689,
+            "recall": 0.9016,
+            "f1": 0.8849,
+            "support": 823
+          },
+          {
+            "label": "VBP",
+            "precision": 0.8471,
+            "recall": 0.9253,
+            "f1": 0.8845,
+            "support": 455
+          },
+          {
+            "label": "VBZ",
+            "precision": 0.9643,
+            "recall": 0.9436,
+            "f1": 0.9539,
+            "support": 745
+          },
+          {
+            "label": "WDT",
+            "precision": 0.8044,
+            "recall": 0.9731,
+            "f1": 0.8808,
+            "support": 186
+          },
+          {
+            "label": "WP",
+            "precision": 0.9851,
+            "recall": 1,
+            "f1": 0.9925,
+            "support": 66
+          },
+          {
+            "label": "WP$",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 6
+          },
+          {
+            "label": "WRB",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 67
+          },
+          {
+            "label": "``",
+            "precision": 1,
+            "recall": 1,
+            "f1": 1,
+            "support": 213
+          },
+          {
+            "label": "macro avg",
+            "precision": 0.8293,
+            "recall": 0.8484,
+            "f1": 0.8089,
+            "support": 37965
+          },
+          {
+            "label": "weighted avg",
+            "precision": 0.9522,
+            "recall": 0.9443,
+            "f1": 0.9468,
+            "support": 37965
+          }
+        ]
+      }
+    },
+    "bigru": {
+      "reported_qualitatively": "The student report describes BiGRU as better than GRU; the supplied executable cell instantiated a unidirectional GRU. Numeric BiGRU performance is not established by the code."
+    }
+  }
+}

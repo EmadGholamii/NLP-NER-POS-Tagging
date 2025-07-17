@@ -1,0 +1,7 @@
+label,precision,recall,f1
+Email Address,0.75,0.882,0.811
+Location,0.5,0.6,0.545
+Name,0.947,0.818,0.878
+Designation,0.64,0.615,0.627
+College Name,0.72,0.643,0.679
+Skills,0.588,0.417,0.488

@@ -1,0 +1,720 @@
+{
+  "dataset": "synthetic demo",
+  "config": {
+    "embedding_dim": 24,
+    "hidden": 24,
+    "layers": 2,
+    "dropout": 0.3,
+    "epochs": 6,
+    "batch_size": 16,
+    "learning_rate": 0.01,
+    "seed": 42
+  },
+  "embedding_source": "random trainable",
+  "matched_vectors": 0,
+  "vocab_size": 51,
+  "tag_count": 10,
+  "splits": {
+    "train": {
+      "sentences": 100,
+      "tokens": 631
+    },
+    "val": {
+      "sentences": 20,
+      "tokens": 125
+    },
+    "test": {
+      "sentences": 24,
+      "tokens": 153
+    }
+  },
+  "models": {
+    "baseline": {
+      "val": {
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "tokens": 125,
+        "per_label": {
+          ".": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 20.0
+          },
+          "DT": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 18.0
+          },
+          "IN": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "JJ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 16.0
+          },
+          "NN": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 17.0
+          },
+          "NNS": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 23.0
+          },
+          "PRP": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "RB": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "VBP": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 7.0
+          },
+          "VBZ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 13.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 125.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 125.0
+          }
+        },
+        "top_errors": [],
+        "oov_tokens": 0,
+        "oov_accuracy": null
+      },
+      "test": {
+        "accuracy": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "tokens": 153,
+        "per_label": {
+          ".": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 24.0
+          },
+          "DT": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 21.0
+          },
+          "IN": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "JJ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 23.0
+          },
+          "NN": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 13.0
+          },
+          "NNS": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 35.0
+          },
+          "PRP": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "RB": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 11.0
+          },
+          "VBP": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 12.0
+          },
+          "VBZ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 12.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 153.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 153.0
+          }
+        },
+        "top_errors": [],
+        "oov_tokens": 0,
+        "oov_accuracy": null
+      }
+    },
+    "gru": {
+      "best_epoch": 6,
+      "history": [
+        {
+          "epoch": 1,
+          "macro_f1": 0.11276494403429389,
+          "accuracy": 0.272,
+          "loss": 2.2322710752487183
+        },
+        {
+          "epoch": 2,
+          "macro_f1": 0.20606516290726815,
+          "accuracy": 0.328,
+          "loss": 2.0008106231689453
+        },
+        {
+          "epoch": 3,
+          "macro_f1": 0.33946221957111244,
+          "accuracy": 0.44,
+          "loss": 1.6833508014678955
+        },
+        {
+          "epoch": 4,
+          "macro_f1": 0.5679472043230376,
+          "accuracy": 0.6,
+          "loss": 1.3169957399368286
+        },
+        {
+          "epoch": 5,
+          "macro_f1": 0.6571268981334157,
+          "accuracy": 0.728,
+          "loss": 0.974338710308075
+        },
+        {
+          "epoch": 6,
+          "macro_f1": 0.8510510055246897,
+          "accuracy": 0.864,
+          "loss": 0.6062101125717163
+        }
+      ],
+      "val": {
+        "accuracy": 0.864,
+        "macro_precision": 0.8400000000000001,
+        "macro_recall": 0.9104379795396419,
+        "macro_f1": 0.8510510055246897,
+        "tokens": 125,
+        "per_label": {
+          ".": {
+            "precision": 0.8333333333333334,
+            "recall": 1.0,
+            "f1-score": 0.9090909090909091,
+            "support": 20.0
+          },
+          "DT": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 18.0
+          },
+          "IN": {
+            "precision": 0.4444444444444444,
+            "recall": 1.0,
+            "f1-score": 0.6153846153846154,
+            "support": 4.0
+          },
+          "JJ": {
+            "precision": 1.0,
+            "recall": 0.6875,
+            "f1-score": 0.8148148148148148,
+            "support": 16.0
+          },
+          "NN": {
+            "precision": 0.7222222222222222,
+            "recall": 0.7647058823529411,
+            "f1-score": 0.7428571428571429,
+            "support": 17.0
+          },
+          "NNS": {
+            "precision": 1.0,
+            "recall": 0.6521739130434783,
+            "f1-score": 0.7894736842105263,
+            "support": 23.0
+          },
+          "PRP": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1-score": 0.8888888888888888,
+            "support": 4.0
+          },
+          "RB": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1-score": 0.75,
+            "support": 3.0
+          },
+          "VBP": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 7.0
+          },
+          "VBZ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 13.0
+          },
+          "accuracy": 0.864,
+          "macro avg": {
+            "precision": 0.8400000000000001,
+            "recall": 0.9104379795396419,
+            "f1-score": 0.8510510055246897,
+            "support": 125.0
+          },
+          "weighted avg": {
+            "precision": 0.9017777777777778,
+            "recall": 0.864,
+            "f1-score": 0.8661793232109021,
+            "support": 125.0
+          }
+        },
+        "top_errors": [
+          {
+            "gold": "JJ",
+            "predicted": "NN",
+            "count": 5
+          },
+          {
+            "gold": "NNS",
+            "predicted": "IN",
+            "count": 4
+          },
+          {
+            "gold": "NN",
+            "predicted": ".",
+            "count": 3
+          },
+          {
+            "gold": "NNS",
+            "predicted": "RB",
+            "count": 2
+          },
+          {
+            "gold": "NNS",
+            "predicted": "PRP",
+            "count": 1
+          },
+          {
+            "gold": "NNS",
+            "predicted": ".",
+            "count": 1
+          },
+          {
+            "gold": "NN",
+            "predicted": "IN",
+            "count": 1
+          }
+        ],
+        "oov_tokens": 0,
+        "oov_accuracy": null,
+        "mean_batch_loss": 0.6062101125717163
+      },
+      "test": {
+        "accuracy": 0.8235294117647058,
+        "macro_precision": 0.7754761904761904,
+        "macro_recall": 0.9046058289536549,
+        "macro_f1": 0.7907117367627196,
+        "tokens": 153,
+        "per_label": {
+          ".": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1-score": 0.8888888888888888,
+            "support": 24.0
+          },
+          "DT": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 21.0
+          },
+          "IN": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 1.0
+          },
+          "JJ": {
+            "precision": 1.0,
+            "recall": 0.6086956521739131,
+            "f1-score": 0.7567567567567568,
+            "support": 23.0
+          },
+          "NN": {
+            "precision": 0.5714285714285714,
+            "recall": 0.9230769230769231,
+            "f1-score": 0.7058823529411765,
+            "support": 13.0
+          },
+          "NNS": {
+            "precision": 1.0,
+            "recall": 0.5142857142857142,
+            "f1-score": 0.6792452830188679,
+            "support": 35.0
+          },
+          "PRP": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1-score": 0.5,
+            "support": 1.0
+          },
+          "RB": {
+            "precision": 0.55,
+            "recall": 1.0,
+            "f1-score": 0.7096774193548387,
+            "support": 11.0
+          },
+          "VBP": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 12.0
+          },
+          "VBZ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 12.0
+          },
+          "accuracy": 0.8235294117647058,
+          "macro avg": {
+            "precision": 0.7754761904761904,
+            "recall": 0.9046058289536549,
+            "f1-score": 0.7907117367627196,
+            "support": 153.0
+          },
+          "weighted avg": {
+            "precision": 0.8922346716464363,
+            "recall": 0.8235294117647058,
+            "f1-score": 0.8213196896222503,
+            "support": 153.0
+          }
+        },
+        "top_errors": [
+          {
+            "gold": "NNS",
+            "predicted": "RB",
+            "count": 9
+          },
+          {
+            "gold": "JJ",
+            "predicted": "NN",
+            "count": 9
+          },
+          {
+            "gold": "NNS",
+            "predicted": ".",
+            "count": 5
+          },
+          {
+            "gold": "NNS",
+            "predicted": "PRP",
+            "count": 2
+          },
+          {
+            "gold": "NNS",
+            "predicted": "IN",
+            "count": 1
+          },
+          {
+            "gold": "NN",
+            "predicted": ".",
+            "count": 1
+          }
+        ],
+        "oov_tokens": 0,
+        "oov_accuracy": null,
+        "mean_batch_loss": 0.6585561633110046
+      }
+    },
+    "bigru": {
+      "best_epoch": 5,
+      "history": [
+        {
+          "epoch": 1,
+          "macro_f1": 0.39353868277250503,
+          "accuracy": 0.56,
+          "loss": 2.217156410217285
+        },
+        {
+          "epoch": 2,
+          "macro_f1": 0.4673632125836611,
+          "accuracy": 0.56,
+          "loss": 1.7407475709915161
+        },
+        {
+          "epoch": 3,
+          "macro_f1": 0.6197459493135116,
+          "accuracy": 0.648,
+          "loss": 1.079854130744934
+        },
+        {
+          "epoch": 4,
+          "macro_f1": 0.8138010376720054,
+          "accuracy": 0.88,
+          "loss": 0.4809138923883438
+        },
+        {
+          "epoch": 5,
+          "macro_f1": 0.9271428571428573,
+          "accuracy": 0.936,
+          "loss": 0.2824280709028244
+        },
+        {
+          "epoch": 6,
+          "macro_f1": 0.9271428571428573,
+          "accuracy": 0.936,
+          "loss": 0.18935705721378326
+        }
+      ],
+      "val": {
+        "accuracy": 0.936,
+        "macro_precision": 0.9333333333333332,
+        "macro_recall": 0.959079283887468,
+        "macro_f1": 0.9271428571428573,
+        "tokens": 125,
+        "per_label": {
+          ".": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 20.0
+          },
+          "DT": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 18.0
+          },
+          "IN": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1-score": 0.5,
+            "support": 4.0
+          },
+          "JJ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 16.0
+          },
+          "NN": {
+            "precision": 1.0,
+            "recall": 0.7647058823529411,
+            "f1-score": 0.8666666666666667,
+            "support": 17.0
+          },
+          "NNS": {
+            "precision": 1.0,
+            "recall": 0.8260869565217391,
+            "f1-score": 0.9047619047619048,
+            "support": 23.0
+          },
+          "PRP": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 4.0
+          },
+          "RB": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "VBP": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 7.0
+          },
+          "VBZ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 13.0
+          },
+          "accuracy": 0.936,
+          "macro avg": {
+            "precision": 0.9333333333333332,
+            "recall": 0.959079283887468,
+            "f1-score": 0.9271428571428573,
+            "support": 125.0
+          },
+          "weighted avg": {
+            "precision": 0.9786666666666666,
+            "recall": 0.936,
+            "f1-score": 0.9483428571428572,
+            "support": 125.0
+          }
+        },
+        "top_errors": [
+          {
+            "gold": "NNS",
+            "predicted": "IN",
+            "count": 4
+          },
+          {
+            "gold": "NN",
+            "predicted": "IN",
+            "count": 4
+          }
+        ],
+        "oov_tokens": 0,
+        "oov_accuracy": null,
+        "mean_batch_loss": 0.2824280709028244
+      },
+      "test": {
+        "accuracy": 0.9869281045751634,
+        "macro_precision": 0.9458333333333334,
+        "macro_recall": 0.9894505494505494,
+        "macro_f1": 0.9590897317298797,
+        "tokens": 153,
+        "per_label": {
+          ".": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 24.0
+          },
+          "DT": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 21.0
+          },
+          "IN": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 1.0
+          },
+          "JJ": {
+            "precision": 0.9583333333333334,
+            "recall": 1.0,
+            "f1-score": 0.9787234042553191,
+            "support": 23.0
+          },
+          "NN": {
+            "precision": 1.0,
+            "recall": 0.9230769230769231,
+            "f1-score": 0.96,
+            "support": 13.0
+          },
+          "NNS": {
+            "precision": 1.0,
+            "recall": 0.9714285714285714,
+            "f1-score": 0.9855072463768116,
+            "support": 35.0
+          },
+          "PRP": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "RB": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 11.0
+          },
+          "VBP": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 12.0
+          },
+          "VBZ": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 12.0
+          },
+          "accuracy": 0.9869281045751634,
+          "macro avg": {
+            "precision": 0.9458333333333334,
+            "recall": 0.9894505494505494,
+            "f1-score": 0.9590897317298797,
+            "support": 153.0
+          },
+          "weighted avg": {
+            "precision": 0.9904684095860568,
+            "recall": 0.9869281045751634,
+            "f1-score": 0.9879088796583492,
+            "support": 153.0
+          }
+        },
+        "top_errors": [
+          {
+            "gold": "NNS",
+            "predicted": "JJ",
+            "count": 1
+          },
+          {
+            "gold": "NN",
+            "predicted": "IN",
+            "count": 1
+          }
+        ],
+        "oov_tokens": 0,
+        "oov_accuracy": null,
+        "mean_batch_loss": 0.2431536614894867
+      }
+    }
+  }
+}

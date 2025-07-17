@@ -1,0 +1,26 @@
+{
+  "train": {
+    "target_annotations": 216,
+    "overlap_or_duplicate_removed": 0,
+    "kept_spans": 216,
+    "documents": 36
+  },
+  "test": {
+    "target_annotations": 72,
+    "overlap_or_duplicate_removed": 0,
+    "kept_spans": 72,
+    "documents": 12
+  },
+  "val": {
+    "target_annotations": 72,
+    "overlap_or_duplicate_removed": 0,
+    "kept_spans": 72,
+    "documents": 12
+  },
+  "split_protocol": "provided test; provided validation or held out from train",
+  "retained_documents": {
+    "train": 36,
+    "val": 12,
+    "test": 12
+  }
+}

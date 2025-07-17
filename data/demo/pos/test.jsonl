@@ -1,0 +1,24 @@
+{"words": ["The", "artist", "builds", "small", "files", "."], "labels": ["DT", "NN", "VBZ", "JJ", "NNS", "."]}
+{"words": ["Engineers", "often", "review", "recent", "reports", "."], "labels": ["NNS", "RB", "VBP", "JJ", "NNS", "."]}
+{"words": ["A", "clear", "gardener", "tests", "the", "systems", "."], "labels": ["DT", "JJ", "NN", "VBZ", "DT", "NNS", "."]}
+{"words": ["A", "large", "analyst", "reviews", "the", "books", "."], "labels": ["DT", "JJ", "NN", "VBZ", "DT", "NNS", "."]}
+{"words": ["The", "chemist", "writes", "large", "records", "."], "labels": ["DT", "NN", "VBZ", "JJ", "NNS", "."]}
+{"words": ["A", "large", "doctor", "writes", "the", "records", "."], "labels": ["DT", "JJ", "NN", "VBZ", "DT", "NNS", "."]}
+{"words": ["Doctors", "often", "review", "recent", "models", "."], "labels": ["NNS", "RB", "VBP", "JJ", "NNS", "."]}
+{"words": ["Artists", "often", "review", "recent", "plans", "."], "labels": ["NNS", "RB", "VBP", "JJ", "NNS", "."]}
+{"words": ["A", "recent", "gardener", "reads", "the", "notes", "."], "labels": ["DT", "JJ", "NN", "VBZ", "DT", "NNS", "."]}
+{"words": ["A", "small", "writer", "tests", "the", "books", "."], "labels": ["DT", "JJ", "NN", "VBZ", "DT", "NNS", "."]}
+{"words": ["Gardeners", "often", "review", "new", "systems", "."], "labels": ["NNS", "RB", "VBP", "JJ", "NNS", "."]}
+{"words": ["Chemists", "often", "review", "new", "papers", "."], "labels": ["NNS", "RB", "VBP", "JJ", "NNS", "."]}
+{"words": ["They", "review", "models", "in", "class", "."], "labels": ["PRP", "VBP", "NNS", "IN", "NN", "."]}
+{"words": ["Writers", "often", "review", "clear", "plans", "."], "labels": ["NNS", "RB", "VBP", "JJ", "NNS", "."]}
+{"words": ["A", "recent", "engineer", "builds", "the", "books", "."], "labels": ["DT", "JJ", "NN", "VBZ", "DT", "NNS", "."]}
+{"words": ["Musicians", "often", "review", "useful", "reports", "."], "labels": ["NNS", "RB", "VBP", "JJ", "NNS", "."]}
+{"words": ["A", "new", "gardener", "writes", "the", "papers", "."], "labels": ["DT", "JJ", "NN", "VBZ", "DT", "NNS", "."]}
+{"words": ["A", "clear", "artist", "builds", "the", "models", "."], "labels": ["DT", "JJ", "NN", "VBZ", "DT", "NNS", "."]}
+{"words": ["A", "clear", "gardener", "builds", "the", "plans", "."], "labels": ["DT", "JJ", "NN", "VBZ", "DT", "NNS", "."]}
+{"words": ["The", "writer", "writes", "new", "designs", "."], "labels": ["DT", "NN", "VBZ", "JJ", "NNS", "."]}
+{"words": ["Musicians", "often", "review", "small", "designs", "."], "labels": ["NNS", "RB", "VBP", "JJ", "NNS", "."]}
+{"words": ["Musicians", "often", "review", "recent", "records", "."], "labels": ["NNS", "RB", "VBP", "JJ", "NNS", "."]}
+{"words": ["Writers", "often", "review", "recent", "plans", "."], "labels": ["NNS", "RB", "VBP", "JJ", "NNS", "."]}
+{"words": ["Students", "often", "review", "recent", "plans", "."], "labels": ["NNS", "RB", "VBP", "JJ", "NNS", "."]}

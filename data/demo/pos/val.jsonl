@@ -1,0 +1,20 @@
+{"words": ["A", "small", "gardener", "writes", "the", "reports", "."], "labels": ["DT", "JJ", "NN", "VBZ", "DT", "NNS", "."]}
+{"words": ["A", "recent", "student", "writes", "the", "systems", "."], "labels": ["DT", "JJ", "NN", "VBZ", "DT", "NNS", "."]}
+{"words": ["Gardeners", "often", "review", "small", "files", "."], "labels": ["NNS", "RB", "VBP", "JJ", "NNS", "."]}
+{"words": ["The", "student", "writes", "recent", "papers", "."], "labels": ["DT", "NN", "VBZ", "JJ", "NNS", "."]}
+{"words": ["The", "analyst", "studies", "clear", "systems", "."], "labels": ["DT", "NN", "VBZ", "JJ", "NNS", "."]}
+{"words": ["They", "review", "records", "in", "class", "."], "labels": ["PRP", "VBP", "NNS", "IN", "NN", "."]}
+{"words": ["The", "student", "builds", "recent", "systems", "."], "labels": ["DT", "NN", "VBZ", "JJ", "NNS", "."]}
+{"words": ["Doctors", "often", "review", "new", "records", "."], "labels": ["NNS", "RB", "VBP", "JJ", "NNS", "."]}
+{"words": ["They", "review", "designs", "in", "class", "."], "labels": ["PRP", "VBP", "NNS", "IN", "NN", "."]}
+{"words": ["The", "chemist", "builds", "recent", "notes", "."], "labels": ["DT", "NN", "VBZ", "JJ", "NNS", "."]}
+{"words": ["Students", "often", "review", "recent", "models", "."], "labels": ["NNS", "RB", "VBP", "JJ", "NNS", "."]}
+{"words": ["They", "review", "files", "in", "class", "."], "labels": ["PRP", "VBP", "NNS", "IN", "NN", "."]}
+{"words": ["A", "new", "analyst", "reads", "the", "reports", "."], "labels": ["DT", "JJ", "NN", "VBZ", "DT", "NNS", "."]}
+{"words": ["A", "useful", "teacher", "tests", "the", "reports", "."], "labels": ["DT", "JJ", "NN", "VBZ", "DT", "NNS", "."]}
+{"words": ["The", "engineer", "reads", "large", "systems", "."], "labels": ["DT", "NN", "VBZ", "JJ", "NNS", "."]}
+{"words": ["The", "teacher", "tests", "large", "reports", "."], "labels": ["DT", "NN", "VBZ", "JJ", "NNS", "."]}
+{"words": ["A", "large", "gardener", "reviews", "the", "files", "."], "labels": ["DT", "JJ", "NN", "VBZ", "DT", "NNS", "."]}
+{"words": ["The", "engineer", "reads", "large", "reports", "."], "labels": ["DT", "NN", "VBZ", "JJ", "NNS", "."]}
+{"words": ["They", "review", "papers", "in", "class", "."], "labels": ["PRP", "VBP", "NNS", "IN", "NN", "."]}
+{"words": ["The", "writer", "studies", "small", "notes", "."], "labels": ["DT", "NN", "VBZ", "JJ", "NNS", "."]}

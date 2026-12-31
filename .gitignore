@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environments / notebooks
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Editor / OS / private settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+
+# Local data and generated artifacts
+data/ner/
+data/pos/
+data/embeddings/
+models/local/
+results/runs/
+*.spacy
